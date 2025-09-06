@@ -226,6 +226,7 @@ h1 {
         padding: 1rem;
         padding-top: 6rem;
     }
+
     .Avenue {
         margin-left: 0rem;
         background-color: white;
@@ -275,22 +276,29 @@ h1 {
 @media screen and (max-width:430px) {
     .truth {
         display: flex;
-        margin-left: 3rem;
+        margin: 0rem 1.5rem;
         justify-content: space-around;
         flex-direction: column;
- 
     }
 
     .truth-text > p {
-        width: 80%;
-        margin-top: 5rem;
     }
 
-    .truth > div{
-        margin-top: 3rem;
+    .truth-text {
+        width: 100%;
+    }
+
+    .truth-text > img{
+        width: 350px !important;
+        height: 200px;
     }
     
-   
+
+    .truth>div {
+        margin-top: 3rem;
+    }
+
+
 }
 
 .news {
@@ -315,20 +323,36 @@ h1 {
     margin-left: 3rem;
 }
 
-@media screen  and (max-width:430px) {
-    
+@media screen and (max-width:430px) {
+    .get {
+        display: flex;
+        margin-left: 3rem;
+        flex-direction: column;
+    }
+
+    .oge>p {
+        width: 80%;
+        margin-top: 5rem;
+    }
+
+    .get>div {
+        margin-top: 3rem;
+    }
 }
 
-.box {
-    display: flex;
-    justify-content: center;
-}
+
+
 
 .ua {
     text-align: center;
     padding-top: 5rem;
     padding-bottom: 5rem;
     font-size: large;
+}
+
+.box {
+    display: flex;
+    justify-content: center;
 }
 
 .worths {
@@ -349,6 +373,15 @@ h1 {
 
 .text-value {
     width: 27%;
+}
+
+@media screen and (max-width:430px) {
+    .box {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        padding: 3rem 5rem;
+    }
 }
 
 .cat {
